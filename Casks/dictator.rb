@@ -1,6 +1,6 @@
 cask "dictator" do
-  version "0.3.0"
-  sha256 "1ebaa916c80bd2a73aada0386e24047f490f338270f7f2f87f500ae14b9456d0"
+  version "0.4.0"
+  sha256 "b7099743da783bb2d1b87917b176c37f61a8a5c173af3b6cf7a344b2257d9081"
 
   url "https://github.com/golovinengineer/canopen-dictator/releases/download/v#{version}/Dictator-#{version}-macos-universal.zip"
   name "Dictator"
