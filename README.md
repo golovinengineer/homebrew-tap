@@ -1,4 +1,17 @@
-# Homebrew tap for Dictator
+# Homebrew tap
+
+The release workflows of both projects update this tap.
+
+## scat
+
+[scat](https://github.com/golovinengineer/scat) is a serial terminal for
+embedded developers, for macOS and Linux.
+
+```sh
+brew install golovinengineer/tap/scat
+```
+
+## Dictator
 
 [Dictator](https://github.com/golovinengineer/canopen-dictator) is a CANopen
 object dictionary editor: a desktop window, a terminal UI and a command line
@@ -17,5 +30,3 @@ The app is not signed with an Apple Developer ID or notarized yet, and
 Homebrew quarantines cask downloads, so macOS blocks the first start. Open
 System Settings → Privacy & Security and click **Open Anyway**, or run
 `xattr -dr com.apple.quarantine /Applications/Dictator.app` once.
-
-The cask is updated automatically by Dictator's release workflow.
